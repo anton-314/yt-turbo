@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# WXT generated + build output
+.wxt/
+.output/
+
+# Release archives
+*.zip
+*.crx
+*.xpi
+
+# Coverage
+coverage/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
